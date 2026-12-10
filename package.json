@@ -30,6 +30,9 @@
     "not ie <= 11",
     "not op_mini all"
   ],
+  "engines": {
+    "node": "16.20.2"
+  },
   "volta": {
     "node": "16.20.2"
   }
