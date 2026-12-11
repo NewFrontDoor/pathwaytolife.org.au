@@ -12,7 +12,8 @@ class Slider extends Component {
       slides: [{
         "src": slider1,
         "alt": "Pathway to Life Entrance",
-        "caption": null
+        "caption": null,
+        "y-offset": "80%",
       },
       {
         "src": slider2,
@@ -54,7 +55,8 @@ class Slider extends Component {
             <figure>
               <a href="#" //eslint-disable-line
               >
-                <img className="img-responsive img-full-width" src={slide.src} width="1440" height="600" alt={slide.alt} title={slide.alt} />    </a>
+                <img className="slider-img-cover" style={{ objectPosition: `${slide["x-offset"] || "center"} ${slide["y-offset"] || "center"}` }} src={slide.src} width="1440" height="600" alt={slide.alt} title={slide.alt} />    
+              </a>
             </figure>
           </li >
         );
