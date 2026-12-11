@@ -13,7 +13,7 @@ class Slider extends Component {
         "src": slider1,
         "alt": "Pathway to Life Entrance",
         "caption": null,
-        "y-offset": "90%",
+        "y-offset": "80%",
       },
       {
         "src": slider2,

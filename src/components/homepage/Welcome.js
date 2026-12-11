@@ -27,7 +27,7 @@ class Welcome extends Component {
 
 
 
-                              <img className="img img-responsive padding-bottom-40" src={motto} alt="logo" />
+                              <img className="img img-responsive padding-bottom-40 motto-img-center" src={motto} alt="logo" />
                               <div className="row">
                                 <div className="col-md-3 col-xs-12 text-center">
                                   <img className="img img-responsive" src={ptlLogo} alt="logo" />

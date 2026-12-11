@@ -77,11 +77,17 @@
   object-fit: cover;
   object-position: center;
   width: 100%;
-  height: 70rem;
+  height: 65rem;
 }
 
 @media (max-width: 1000px) {
   .slider-img-cover {
     height: 30rem;
   }
+}
+
+.motto-img-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
